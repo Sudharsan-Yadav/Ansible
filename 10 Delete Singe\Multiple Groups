@@ -3,15 +3,15 @@
   connection: ssh
 
   tasks:
-    - name: Create a new group
+    - name: Remove an existing group
       group: name=India state=absent
 
-    - name: Create an another group
+    - name: Remove an existing group
       group:
         name: US
         state: absent
 
-    - name: Create multiple groups
+    - name: Remove multiple groups
       group: name={{item}} state=absent
       with_items:
         - Russia
