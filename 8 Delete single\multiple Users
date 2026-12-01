@@ -3,10 +3,10 @@
   connection: ssh
 
   tasks:
-    - name: Create a new user
+    - name: Remove a new user
       user: name=sai state=absent
 
-    - name: Create multiple users
+    - name: Remove multiple users
       user: name={{item}} state=absent
       with_items:
         - TCS
