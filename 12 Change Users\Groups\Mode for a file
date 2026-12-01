@@ -3,7 +3,7 @@
   connection: ssh
 
   tasks:
-    - name: Create another file inside an another folder
+    - name: Change the owner, group and mode for a file
       file:
         path: "/root/Country/India"
         state: touch
